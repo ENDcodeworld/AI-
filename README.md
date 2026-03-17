@@ -1,61 +1,49 @@
----
-AIGC:
-    ContentProducer: Minimax Agent AI
-    ContentPropagator: Minimax Agent AI
-    Label: AIGC
-    ProduceID: "00000000000000000000000000000000"
-    PropagateID: "00000000000000000000000000000000"
-    ReservedCode1: 3045022100eac675aeeefeb2a6f453a2c196e83f14fa65f1d1d71ca1702d22ccadc5bfda790220323ca3c5118d489a3a9510eb452cd017508c1431fc36b213a368cdc3002a37e3
-    ReservedCode2: 3046022100adbd53735b05bf4c803d1f3784d7a7db8b10a61951c35f207806b0066ea38c80022100a7037e5e2449f16c73b1d5d0f1d8d0bf0fa2a6fd1974bc075dd36b1e05a10353
----
+<div align="center">
 
-# React + TypeScript + Vite
+# 🤖 AI -
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**AI Robot Community & Knowledge Hub**
 
-Currently, two official plugins are available:
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat-square&logo=typescript)](https://typescriptlang.org)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+专属 AI 机器人的资讯和社区
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## 🌟 项目简介
 
-- Configure the top-level `parserOptions` property like this:
+汇聚 AI 机器人领域的最新资讯、技术教程、开源项目和应用案例。
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+## 📰 内容板块
+
+| 板块 | 描述 |
+|:-----|:-----|
+| 📰 AI 资讯 | 每日 AI 领域最新动态 |
+| 📚 技术教程 | AI/ML/机器人开发教程 |
+| 🔧 开源项目 | 优秀 AI 开源项目推荐 |
+| 💬 社区讨论 | AI 技术交流与问答 |
+| 🏆 案例展示 | AI 应用案例与落地实践 |
+
+## 🛠️ 技术栈
+
+- **前端**: TypeScript, React/Next.js
+- **后端**: Node.js, Python
+- **AI**: LLM, RAG, Agent
+
+## 🚀 快速开始
+
+```bash
+git clone https://github.com/ENDcodeworld/AI-.git
+cd AI-
+npm install
+npm run dev
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+## 🤝 贡献
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
+欢迎提交 PR 和 Issue！
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+## 📜 License
+
+[MIT](LICENSE)
